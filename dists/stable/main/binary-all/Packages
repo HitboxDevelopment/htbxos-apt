@@ -40,6 +40,27 @@ Description: HTBXos page for the Cockpit web panel
  does with buttons: profiles, apps, ports, SSH keys, updates and malware
  scans. Every action runs htbx.
 
+Package: cockpit-htbxos
+Architecture: all
+Version: 0.8.0
+Priority: optional
+Section: admin
+Source: htbx
+Maintainer: Hitbox Development <hitboxdevelopment@users.noreply.github.com>
+Installed-Size: 70
+Depends: htbx (= 0.8.0), cockpit-bridge (>= 300)
+Filename: pool/main/cockpit-htbxos_0.8.0_all.deb
+Size: 18596
+MD5sum: d72a769ab0fc22009742468c2f1ba066
+SHA1: 8b26c00126a34611858952ca92917f58e070944a
+SHA256: 107e91ea3c23b8ad705a790932ec7a568a0f2cca1262b8e5b754732181ca05ed
+SHA512: c61132da0eba8644f6bbd54dfc5db44d237e61f890bb57748a0e916b303f0312c3621d95b3e5afcaefd685d1d2fadf6be80affc97193320e347b2ec77b99c547
+Homepage: https://github.com/HitboxDevelopment/htbx-cli
+Description: HTBXos page for the Cockpit web panel
+ Adds an "HTBXos" page to Cockpit that does everything the htbx command
+ does with buttons: profiles, apps, ports, SSH keys, updates and malware
+ scans. Every action runs htbx.
+
 Package: htbx
 Architecture: all
 Version: 0.6.0
@@ -82,6 +103,32 @@ MD5sum: d8ce664624eeb604c0e8eb1d15e63abe
 SHA1: cb6ddb5563a1e1f568b1a6a1f88e733053112a53
 SHA256: 1f9ee283f574a2696549f87b924c3f94f70195d42c2b4c32bdf547c12b36d9c7
 SHA512: d68ac21e8b78c98ef35647d0854db381347ee98bb7313d6e24c76c1ae626712d3f2c11954d657d5eeaeee6b0999e4e7d6ab56d2b0fa5e0f7f8694b1697242b20
+Homepage: https://github.com/HitboxDevelopment/htbx-cli
+Description: HTBXos admin helper
+ htbx does the common HTBXos admin tasks from one command: install
+ profiles, open and close firewall ports (firewalld), add SSH keys,
+ turn automatic updates and the web panel on or off, install one-command
+ Podman apps and run malware scans.
+ .
+ It also ships the profile and app catalogs and the shell library the
+ HTBXos installer uses.
+
+Package: htbx
+Architecture: all
+Version: 0.8.0
+Priority: optional
+Section: admin
+Maintainer: Hitbox Development <hitboxdevelopment@users.noreply.github.com>
+Installed-Size: 160
+Depends: bash, curl, iproute2, python3, python3-yaml
+Recommends: firewalld, podman, slirp4netns
+Suggests: cockpit-htbxos, clamav, lynis
+Filename: pool/main/htbx_0.8.0_all.deb
+Size: 40404
+MD5sum: 9e08522c3b0829a270d3c4f8c49f6f1c
+SHA1: 2b02b27f2614c3f17ca32a7f2e7408a93fd2106e
+SHA256: 9e696fe440c9306adf3754a7574d8120ac4e0d90535ab1aeaf9655c63a4ae21a
+SHA512: a5a662fbdce1679d66140678f8c6cb9b464ff5c4d312467e6c93a5f06abdfc83a08ccd5670e318fc229c1738b667a3b0c175fd34fc301f2426196655a4f7e8b2
 Homepage: https://github.com/HitboxDevelopment/htbx-cli
 Description: HTBXos admin helper
  htbx does the common HTBXos admin tasks from one command: install
